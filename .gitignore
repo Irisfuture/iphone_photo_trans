@@ -1,0 +1,38 @@
+# Python virtual environment (recreate with setup_env.ps1)
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime cache / user-specific config
+.cache/
+config.json
+photo/
+_records/
+*.log
+*.part
+
+# iPhone/iCloud test and diagnostic artifacts
+.real_trial/
+.real_trial*/
+.real_trial_result.json
+.album_probe.json
+.local_report.json
+.trial_*.json
+.tmp*/
+
+# Local backups / large archives (not source code)
+记录/
+
+# OS / editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,21 @@
+# 本项目在 Python 3.8 + Windows 上的最小运行依赖。
+# pymobiledevice3 需要单独使用 --no-deps 安装，见 setup_env.ps1。
+sv-ttk==2.5.1
+
+construct>=2.9.29
+cryptography==41.0.7
+packaging
+click
+coloredlogs
+pygments
+ipython
+zeroconf
+ifaddr
+psutil
+asn1
+bpylist2
+hexdump
+tqdm
+requests
+arrow
+parameter-decorators
